@@ -2,6 +2,8 @@
 
 Professional construction and contracting services website for Vieira Contracting LLC, serving New Jersey, New York, and Pennsylvania.
 
+🌐 **Live Site:** [View on GitHub Pages](https://qamarshahid.github.io/vieira-contracting/)
+
 ## Services
 
 - Concrete & Foundations
@@ -19,7 +21,7 @@ Professional construction and contracting services website for Vieira Contractin
 - TypeScript
 - Vite
 - Tailwind CSS
-- React Router
+- React Router (HashRouter for GitHub Pages)
 
 ## Features
 
@@ -30,6 +32,7 @@ Professional construction and contracting services website for Vieira Contractin
 - ✅ Project portfolio
 - ✅ Contact forms
 - ✅ FAQ section
+- ✅ GitHub Pages ready
 
 ## Getting Started
 
@@ -51,6 +54,24 @@ npm run dev
 npm run build
 ```
 
+### Preview Production Build
+
+```bash
+npm run preview
+```
+
+## GitHub Pages Deployment
+
+This project is configured for automatic deployment to GitHub Pages via GitHub Actions. 
+
+**To enable GitHub Pages:**
+1. Go to your repository settings
+2. Navigate to "Pages" in the left sidebar
+3. Under "Source", select "GitHub Actions"
+4. The site will automatically deploy on every push to the `main` branch
+
+The site will be available at: `https://[your-username].github.io/vieira-contracting/`
+
 ## Contact
 
 **Vieira Contracting LLC**
@@ -61,4 +82,3 @@ npm run build
 ## License
 
 © 2025 Vieira Contracting LLC. All rights reserved.
-

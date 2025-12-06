@@ -19,7 +19,14 @@ export default function SEO({
   noindex = false,
 }: SEOProps) {
   const location = useLocation();
-  const canonicalUrl = `https://vieiracontracting.com${location.pathname}`;
+  // Use GitHub Pages URL for development, production URL for live site
+  const isGitHubPages = typeof window !== 'undefined' && window.location.hostname.includes('github.io');
+  const baseUrl = isGitHubPages
+    ? `https://${window.location.hostname}${window.location.pathname.split('/').slice(0, -1).join('/')}`
+    : 'https://vieiracontracting.com';
+  // For HashRouter, remove the hash from pathname
+  const pathname = location.pathname || '/';
+  const canonicalUrl = `${baseUrl}${pathname}`;
 
   useEffect(() => {
     // Update document title
